@@ -1,0 +1,39 @@
+----------------------------------------------------
+
+1. CARPETAS Y ARCHIVOS DEL ENTORNO DE TRABAJO (IGNORAR SIEMPRE)
+
+----------------------------------------------------
+
+Entorno virtual de Python
+
+venv/
+.venv/
+
+Variables de entorno secretas
+
+.env
+.env.local
+
+Archivos de caché de Python
+
+pycache/
+*.pyc
+*.pyo
+
+----------------------------------------------------
+
+2. CARPETAS CREADAS POR LA APLICACIÓN
+
+----------------------------------------------------
+
+Archivos de subidas o logs
+
+uploads/
+*.log
+# Node
+node_modules/
+dist/
+
+# Sistema
+.DS_Store
+Thumbs.db
