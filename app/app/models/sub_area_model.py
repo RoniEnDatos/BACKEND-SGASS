@@ -17,17 +17,27 @@ class ComSubArea(Base):
     # ==========================================================
     # CAMPOS
     # ==========================================================
-    id = Column(Integer, primary_key=True, index=True)
+    id = Column(
+        Integer, 
+        primary_key=True, 
+        index=True
+        )
 
     areaId = Column(
         Integer,
         ForeignKey("com_area.id"),
         nullable=False
-    )
+        )
 
-    subArea = Column(String(150), nullable=False)
+    subArea = Column(
+        String(150), 
+        nullable=False
+        )
 
-    activo = Column(Boolean, default=True)
+    activo = Column(
+        Boolean, 
+        default=True
+        )
 
     # ==========================================================
     # RELACIONES

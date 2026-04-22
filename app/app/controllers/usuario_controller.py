@@ -41,10 +41,8 @@ def registrar_usuario(db: Session, datos):
                 status_code=404,
                 detail="Cargo no encontrado o inactivo"
             )
-
         raise
-
-
+    
 def obtener_usuarios(db: Session, usuario_actual: ComUsuario):
     """
     Caso de uso: listado de usuarios VISIBLES según jerarquía.
